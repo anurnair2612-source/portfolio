@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anupama R Nair | Developer Portfolio</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ["Inter", "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+
+<body class="bg-slate-950 font-sans text-slate-200 antialiased selection:bg-indigo-500/30 selection:text-indigo-200">
+  <header class="sticky top-0 z-50 border-b border-slate-800/80 bg-slate-950/85 backdrop-blur-md">
+    <nav class="mx-auto flex max-w-5xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
+      <a href="#top" class="text-lg font-bold tracking-tight text-white transition-colors hover:text-indigo-400">
+        Anupama <span class="text-indigo-400">| Portfolio</span>
+      </a>
+
+      <div class="hidden items-center gap-6 text-sm font-medium text-slate-300 md:flex">
+        <a href="#about" class="transition-colors hover:text-indigo-400">About</a>
+        <a href="#projects" class="transition-colors hover:text-indigo-400">Projects</a>
+        <a href="#hackathons" class="transition-colors hover:text-indigo-400">Hackathons</a>
+        <a href="#skills" class="transition-colors hover:text-indigo-400">Skills</a>
+        <a href="#education" class="transition-colors hover:text-indigo-400">Education</a>
+        <a href="mailto:anurnair2612@gmail.com" class="rounded-lg bg-indigo-600 px-4 py-2 text-white transition-colors hover:bg-indigo-500">
+          Contact
+        </a>
+      </div>
+
+      <button
+        id="mobile-menu-btn"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-controls="mobile-menu"
+        aria-expanded="false"
+        class="rounded-lg p-2 text-slate-300 transition-colors hover:bg-slate-800 hover:text-white md:hidden"
+      >
+        <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </nav>
+
+    <div id="mobile-menu" class="hidden border-t border-slate-800 bg-slate-950 px-4 py-4 md:hidden">
+      <div class="flex flex-col space-y-3 text-sm font-medium text-slate-300">
+        <a href="#about" class="mobile-link rounded-lg px-3 py-2 hover:bg-slate-900 hover:text-indigo-400">About</a>
+        <a href="#projects" class="mobile-link rounded-lg px-3 py-2 hover:bg-slate-900 hover:text-indigo-400">Projects</a>
+        <a href="#hackathons" class="mobile-link rounded-lg px-3 py-2 hover:bg-slate-900 hover:text-indigo-400">Hackathons</a>
+        <a href="#skills" class="mobile-link rounded-lg px-3 py-2 hover:bg-slate-900 hover:text-indigo-400">Skills</a>
+        <a href="#education" class="mobile-link rounded-lg px-3 py-2 hover:bg-slate-900 hover:text-indigo-400">Education</a>
+        <a href="mailto:anurnair2612@gmail.com" class="mobile-link rounded-lg bg-indigo-600 px-3 py-2 text-center text-white hover:bg-indigo-500">Contact Me</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+    <section class="py-16 sm:py-24">
+      <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-indigo-500/30 bg-indigo-500/10 px-3.5 py-1.5 text-xs font-medium text-indigo-300">
+        <span class="h-2 w-2 animate-pulse rounded-full bg-indigo-400"></span>
+        Open to Entry-Level Internships &amp; Collaborative Projects
+      </div>
+
+      <h1 class="text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
+        Anupama R Nair
+      </h1>
+
+      <p class="mt-4 text-lg font-medium text-indigo-400 sm:text-xl">
+        B.Tech Computer Science &amp; Engineering Student (S4) | LBS Institute of Technology
+      </p>
+
+      <div class="mt-3 flex items-center gap-2 text-sm text-slate-400">
+        <span>Thiruvananthapuram, Kerala</span>
+      </div>
+
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="mailto:anurnair2612@gmail.com" class="rounded-xl bg-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow-lg shadow-indigo-500/20 transition-all hover:bg-indigo-500">
+          Email Me
+        </a>
+        <a href="https://github.com/anurnair2612-source" target="_blank" rel="noopener noreferrer" class="rounded-xl border border-slate-700 bg-slate-900 px-5 py-3 text-sm font-semibold text-slate-200 transition-all hover:border-indigo-500/50 hover:bg-slate-800">
+          GitHub
+        </a>
+        <a href="https://linkedin.com/in/anupama-r-nair-208336383" target="_blank" rel="noopener noreferrer" class="rounded-xl border border-slate-700 bg-slate-900 px-5 py-3 text-sm font-semibold text-slate-200 transition-all hover:border-indigo-500/50 hover:bg-slate-800">
+          LinkedIn
+        </a>
+      </div>
+    </section>
+
+    <section id="about" class="scroll-mt-20 border-t border-slate-800/80 py-14">
+      <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">About Me</h2>
+      <div class="mt-6 rounded-2xl border border-slate-800 bg-slate-900/60 p-6 sm:p-8">
+        <p class="text-base leading-relaxed text-slate-300 sm:text-lg">
+          I am a B.Tech Computer Science and Engineering student (Expected Graduation: 2029) at
+          <span class="font-medium text-white">LBS Institute of Technology</span>, currently in Semester 4.
+          With hands-on experience in hackathon ideation, rapid prototyping, and AI-assisted development,
+          I enjoy turning problem statements into practical software solutions. I am actively seeking an
+          <span class="font-medium text-indigo-400">entry-level internship or collaborative project opportunity</span>
+          where I can apply my problem-solving skills, learn from experienced developers, and build impactful tools.
+        </p>
+      </div>
+    </section>
+
+    <section id="projects" class="scroll-mt-20 border-t border-slate-800/80 py-14">
+      <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">Projects</h2>
+
+      <div class="mt-8 grid gap-6 md:grid-cols-2">
+        <article class="flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/60 p-6 transition-colors hover:border-indigo-500/40">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="text-xl font-bold text-white">GateEasy</h3>
+              <span class="rounded-full border border-amber-500/30 bg-amber-500/10 px-3 py-1 text-xs font-medium text-amber-300">In Progress</span>
+            </div>
+            <p class="mt-1 text-sm font-medium text-indigo-400">College Gate Pass Web Prototype</p>
+            <p class="mt-4 text-sm leading-relaxed text-slate-300">
+              Designing a web application to simplify and digitize student college gate pass requests.
+              Currently developing the foundational interface and core request workflow as a hands-on learning project.
+            </p>
+          </div>
+          <div class="mt-6 flex flex-wrap gap-2">
+            <span class="rounded-lg bg-slate-800 px-2.5 py-1 text-xs text-slate-300">HTML</span>
+            <span class="rounded-lg bg-slate-800 px-2.5 py-1 text-xs text-slate-300">CSS</span>
+            <span class="rounded-lg bg-slate-800 px-2.5 py-1 text-xs text-slate-300">JavaScript</span>
+            <span class="rounded-lg bg-slate-800 px-2.5 py-1 text-xs text-slate-300">UI/UX</span>
+          </div>
+        </article>
+
+        <article class="flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/60 p-6 transition-colors hover:border-indigo-500/40">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="text-xl font-bold text-white">Password Generator</h3>
+              <span class="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-300">Completed</span>
+            </div>
+            <p class="mt-1 text-sm font-medium text-indigo-400">JavaScript Web Utility</p>
+            <p class="mt-4 text-sm leading-relaxed text-slate-300">
+              Built a web-based tool that generates randomized passwords using JavaScript.
+              Implemented randomization logic to support stronger, less predictable passwords for everyday security.
+            </p>
+          </div>
+          <div class="mt-6 flex flex-wrap gap-2">
+            <span class="rounded-lg bg-slate-800 px-2.5 py-1 text-xs text-slate-300">JavaScript</span>
+            <span class="rounded-lg bg-slate-800 px-2.5 py-1 text-xs text-slate-300">HTML</span>
+            <span class="rounded-lg bg-slate-800 px-2.5 py-1 text-xs text-slate-300">CSS</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="hackathons" class="scroll-mt-20 border-t border-slate-800/80 py-14">
+      <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">Hackathon Experience</h2>
+
+      <div class="mt-8 rounded-2xl border border-slate-800 bg-slate-900/60 p-6 sm:p-8">
+        <div class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <h3 class="text-xl font-bold text-white">Participant</h3>
+            <p class="text-sm font-medium text-indigo-400">TinkerHack, Edunova, and Useless Project Hackathons</p>
+          </div>
+          <span class="inline-flex w-fit items-center rounded-lg border border-indigo-500/30 bg-indigo-500/10 px-3 py-1 text-xs font-medium text-indigo-300">
+            Team Collaboration &amp; Rapid Prototyping
+          </span>
+        </div>
+
+        <ul class="mt-5 space-y-3 text-sm leading-relaxed text-slate-300 sm:text-base">
+          <li>Collaborated with peers under tight time constraints to brainstorm concepts and research problem statements.</li>
+          <li>Helped develop raw ideas into functional prototypes and working demonstrations.</li>
+          <li>Applied AI-assisted coding workflows and learned modern development tools during hackathon sprints.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="skills" class="scroll-mt-20 border-t border-slate-800/80 py-14">
+      <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">Technical Skills</h2>
+
+      <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6">
+          <h3 class="text-sm font-semibold uppercase tracking-wider text-indigo-400">Languages</h3>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-3 py-1.5 text-sm">JavaScript</span>
+            <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-3 py-1.5 text-sm">HTML</span>
+            <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-3 py-1.5 text-sm">CSS</span>
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6">
+          <h3 class="text-sm font-semibold uppercase tracking-wider text-indigo-400">Tools</h3>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-3 py-1.5 text-sm">Git</span>
+            <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-3 py-1.5 text-sm">GitHub</span>
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6">
+          <h3 class="text-sm font-semibold uppercase tracking-wider text-indigo-400">Development</h3>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-3 py-1.5 text-sm">Rapid prototyping</span>
+            <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-3 py-1.5 text-sm">Debugging</span>
+            <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-3 py-1.5 text-sm">AI-assisted development</span>
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6 sm:col-span-1 lg:col-span-2">
+          <h3 class="text-sm font-semibold uppercase tracking-wider text-indigo-400">Problem Solving</h3>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-3 py-1.5 text-sm">Problem statement research</span>
+            <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-3 py-1.5 text-sm">Creative ideation</span>
+            <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-3 py-1.5 text-sm">Brainstorming</span>
+            <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-3 py-1.5 text-sm">Concept design</span>
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6">
+          <h3 class="text-sm font-semibold uppercase tracking-wider text-indigo-400">Collaboration</h3>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-3 py-1.5 text-sm">Adaptability</span>
+            <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-3 py-1.5 text-sm">Teamwork</span>
+            <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-3 py-1.5 text-sm">Fast learning</span>
+            <span class="rounded-lg border border-slate-700 bg-slate-800/80 px-3 py-1.5 text-sm">Hackathon collaboration</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="scroll-mt-20 border-t border-slate-800/80 py-14">
+      <h2 class="text-2xl font-bold tracking-tight text-white sm:text-3xl">Education &amp; Certifications</h2>
+
+      <div class="mt-8 grid gap-6 md:grid-cols-2">
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6">
+          <span class="text-xs font-semibold uppercase tracking-wider text-indigo-400">Education</span>
+          <h3 class="mt-2 text-lg font-bold text-white">Bachelor of Technology in Computer Science &amp; Engineering</h3>
+          <p class="mt-1 text-sm font-medium text-slate-300">LBS Institute of Technology</p>
+          <p class="mt-3 text-sm text-slate-400">Currently in Semester 4 (S4) &bull; Expected Graduation: 2029</p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/60 p-6">
+          <span class="text-xs font-semibold uppercase tracking-wider text-indigo-400">Certifications &amp; Workshops</span>
+          <h3 class="mt-2 text-lg font-bold text-white">Robohive Workshop</h3>
+          <p class="mt-1 text-sm font-medium text-slate-300">Participation Certificate</p>
+          <p class="mt-3 text-sm text-slate-400">Hands-on workshop participation exploring robotics and practical engineering concepts.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-800/80 bg-slate-950 py-10">
+    <div class="mx-auto flex max-w-5xl flex-col items-center justify-between gap-4 px-4 text-center text-sm text-slate-400 sm:flex-row sm:px-6 sm:text-left lg:px-8">
+      <div>
+        <p class="font-semibold text-white">Anupama R Nair</p>
+        <p class="mt-1">Thiruvananthapuram, Kerala &bull; 9778216545</p>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-5">
+        <a href="mailto:anurnair2612@gmail.com" class="transition-colors hover:text-indigo-400">anurnair2612@gmail.com</a>
+        <a href="https://github.com/anurnair2612-source" target="_blank" rel="noopener noreferrer" class="transition-colors hover:text-indigo-400">GitHub</a>
+        <a href="https://linkedin.com/in/anupama-r-nair-208336383" target="_blank" rel="noopener noreferrer" class="transition-colors hover:text-indigo-400">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById("mobile-menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+    const mobileLinks = document.querySelectorAll(".mobile-link");
+
+    menuBtn.addEventListener("click", () => {
+      const isExpanded = menuBtn.getAttribute("aria-expanded") === "true";
+      menuBtn.setAttribute("aria-expanded", String(!isExpanded));
+      mobileMenu.classList.toggle("hidden", isExpanded);
+    });
+
+    mobileLinks.forEach((link) => {
+      link.addEventListener("click", () => {
+        mobileMenu.classList.add("hidden");
+        menuBtn.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && !mobileMenu.classList.contains("hidden")) {
+        mobileMenu.classList.add("hidden");
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.focus();
+      }
+    });
+  </script>
+</body>
+</html>
